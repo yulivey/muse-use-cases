@@ -5,13 +5,13 @@
 > Meta 个人 AI 智能体 **Muse** 的真实高价值玩法合集。
 > 收录标准：**收录 X / Reddit / Instagram / Facebook / Threads 上的真实用户分享**，优先收录结果明确、有数字、可复制的案例。
 
-📊 **收录案例：584** ｜ 🕐 **最后更新：2026-11-27** ｜ 🤖 每日 0 点自动更新 ｜ 🌐 **在线预览站（支持中英双语）：https://jaxxchen003.github.io/muse-use-cases/**
+📊 **收录案例：584** ｜ 🕐 **最后更新：2026-11-27** ｜ 🤖 每日 0 点自动更新 ｜ 🌐 **在线预览站（支持中英双语）：https://yulivey.github.io/muse-use-cases/**
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
+[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/yulivey)
 
 ---
 
-## 🎁 我的 Muse 邀请码：`NWR2CN`
+## 🎁 我的 Muse 邀请码：`LFL4G3`
 
 欢迎使用我的邀请码加入 Muse，一起玩转 AI 智能体！
 
@@ -26,8 +26,8 @@
 
 首页 banner 和邀请码页的置顶位不再是广告：每周只有 **3 个**，先到先得，周一 00:00（北京时间）清空重排。
 
-1. 在 X 上发一条分享，帖子正文须包含本仓库链接 `github.com/jaxxchen003/muse-use-cases`，且须在本周内发布；
-2. 到 [Issues](https://github.com/jaxxchen003/muse-use-cases/issues/new?template=apply-pin.yml) 用「申请本周置顶」模板提交：你的 X 用户名、分享帖链接、要置顶的案例编号；
+1. 在 X 上发一条分享，帖子正文须包含本仓库链接 `github.com/yulivey/muse-use-cases`，且须在本周内发布；
+2. 到 [Issues](https://github.com/yulivey/muse-use-cases/issues/new?template=apply-pin.yml) 用「申请本周置顶」模板提交：你的 X 用户名、分享帖链接、要置顶的案例编号；
 3. 定时任务每天 00:30 自动核验：帖子真实存在、作者是你本人、案例原帖的作者也是你本人；通过后按提交先后上首页，名额满了就排队，申请自提交起 7 天内有效。
 
 只能置顶你自己的案例；核验不通过不会单独通知。
@@ -4023,9 +4023,9 @@
 
 ## ⭐ Star History
 
-[![GitHub stars](https://img.shields.io/github/stars/jaxxchen003/muse-use-cases?style=flat)](https://github.com/jaxxchen003/muse-use-cases/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/yulivey/muse-use-cases?style=flat)](https://github.com/yulivey/muse-use-cases/stargazers)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jaxxchen003/muse-use-cases&type=Date)](https://star-history.com/#jaxxchen003/muse-use-cases&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=yulivey/muse-use-cases&type=Date)](https://star-history.com/#yulivey/muse-use-cases&Date)
 
 ---
 
@@ -4135,4 +4135,4 @@
 
 ---
 
-*Made with 💡 by [jaxxchen003](https://github.com/jaxxchen003) · PR / Issue 欢迎*
+*Made with 💡 by [yulivey](https://github.com/yulivey) · PR / Issue 欢迎*

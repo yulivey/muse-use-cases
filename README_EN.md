@@ -5,13 +5,13 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **584 cases** ｜ 🕐 **Last updated: 2026-11-27** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://jaxxchen003.github.io/muse-use-cases/**
+📊 **584 cases** ｜ 🕐 **Last updated: 2026-11-27** ｜ 🤖 Auto-updated daily at 00:00 (Beijing time) ｜ 🌐 **Live site (Chinese/English): https://yulivey.github.io/muse-use-cases/**
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/jaxxchen003) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/chrischen003)
+[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?style=flat&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/yulivey)
 
 ---
 
-## 🎁 My Muse invite code: `NWR2CN`
+## 🎁 My Muse invite code: `LFL4G3`
 
 - 📱 **Mobile app**: Muse App → Settings → **Redeem token** (available within 48 hours of joining)
 - 💻 **Web**: muse.ai → Settings → General → Usage → **Redeem invite code**
@@ -24,8 +24,8 @@
 
 The homepage banner and invite-page slots are no longer ads: only **3 slots** each week, first come first served, reset every Monday at 00:00 (Beijing time).
 
-1. Post on X sharing this repo — the post must link `github.com/jaxxchen003/muse-use-cases` and be published within the current week;
-2. File an Issue with the [“Apply for this week's pin”](https://github.com/jaxxchen003/muse-use-cases/issues/new?template=apply-pin.yml) template: your X handle, the share-post link, and the case number to pin;
+1. Post on X sharing this repo — the post must link `github.com/yulivey/muse-use-cases` and be published within the current week;
+2. File an Issue with the [“Apply for this week's pin”](https://github.com/yulivey/muse-use-cases/issues/new?template=apply-pin.yml) template: your X handle, the share-post link, and the case number to pin;
 3. A scheduled job verifies daily at 00:30: the post exists, you wrote it, and the case's original author is you. Verified entries take the open slots in submission order; overflow waits in line, and an application stays valid for 7 days from submission.
 
 You can only pin your own case; failed verifications are not notified individually.
@@ -1340,9 +1340,9 @@ Auto-updated daily at 00:00 (Beijing time).
 
 ## ⭐ Star History
 
-[![GitHub stars](https://img.shields.io/github/stars/jaxxchen003/muse-use-cases?style=flat)](https://github.com/jaxxchen003/muse-use-cases/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/yulivey/muse-use-cases?style=flat)](https://github.com/yulivey/muse-use-cases/stargazers)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jaxxchen003/muse-use-cases&type=Date)](https://star-history.com/#jaxxchen003/muse-use-cases&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=yulivey/muse-use-cases&type=Date)](https://star-history.com/#yulivey/muse-use-cases&Date)
 
 ---
 
@@ -1452,4 +1452,4 @@ Auto-updated daily at 00:00 (Beijing time).
 
 ---
 
-*Made with 💡 by [jaxxchen003](https://github.com/jaxxchen003) · PRs / Issues welcome*
+*Made with 💡 by [yulivey](https://github.com/yulivey) · PRs / Issues welcome*
