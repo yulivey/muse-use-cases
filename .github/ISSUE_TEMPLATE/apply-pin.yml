@@ -8,15 +8,15 @@ body:
     attributes:
       label: 你的 X 用户名
       description: 只能置顶你自己的案例，案例原帖的作者须是这个账号
-      placeholder: 例：jaxxchen003（不用带 @）
+      placeholder: 例：yulivey（不用带 @）
     validations:
       required: true
   - type: input
     id: post
     attributes:
       label: X 分享帖链接
-      description: 在 X 上分享本仓库的帖子，帖子正文或链接须包含 github.com/jaxxchen003/muse-use-cases，且须在本周内发布
-      placeholder: 例：https://x.com/jaxxchen003/status/1234567890123456789
+      description: 在 X 上分享本仓库的帖子，帖子正文或链接须包含 github.com/yulivey/muse-use-cases，且须在本周内发布
+      placeholder: 例：https://x.com/yulivey/status/1234567890123456789
     validations:
       required: true
   - type: input
